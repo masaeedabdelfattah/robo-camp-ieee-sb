@@ -1,0 +1,104 @@
+@media (max-width: 1100px) {
+  #burger {
+    display: inline-block;
+  }
+  #nav {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    inset-inline: 0;
+    flex-direction: column;
+    background: #150c33f5;
+    border: 1px solid #ffffff25;
+    border-radius: 22px;
+    padding: 14px;
+    max-height: 75svh;
+    overflow: auto;
+  }
+  #nav.open {
+    display: flex;
+  }
+  #nav a {
+    font-size: 16px;
+    padding: 10px 16px;
+  }
+}
+@media (max-width: 760px) {
+  .bar .pill {
+    padding: 8px 14px;
+  }
+  .logo {
+    width: 46px;
+    height: 46px;
+    font-size: 9px;
+  }
+  .hero {
+    gap: 10px;
+    padding-top: 96px;
+    padding-bottom: 30svh;
+  }
+  .sec {
+    padding: 100px 20px;
+  }
+  .trio,
+  .quad,
+  .awards,
+  .lab,
+  footer {
+    grid-template-columns: 1fr;
+  }
+  #scene {
+    opacity: 0.85;
+  }
+  body.dense #scene {
+    opacity: 0.4;
+  }
+  .line b {
+    width: 38px;
+    height: 38px;
+    font-size: 12px;
+  }
+  .line::before,
+  #fill {
+    top: 18px;
+  }
+  .line button span {
+    font-size: 9px;
+  }
+  html[lang="en"] .line button span {
+    display: none;
+  }
+  .day {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    padding: 24px 18px;
+  }
+  .day ul {
+    justify-content: center;
+  }
+  .podium {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .podium > div {
+    min-height: 0 !important;
+  }
+  .podium .step1 {
+    order: -1;
+  }
+  .big {
+    padding: 18px 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

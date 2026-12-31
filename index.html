@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>بوت كامب الروبوتات — 5 أيام</title>
+  <meta name="claude:search"
+    content="Arabic and English website for a seven-day robotics bootcamp and competition for students. Sections cover the journey day by day, hands-on work, the final challenge, prizes, registration and FAQ. Dark neon purple with animated 3D robots that flip when clicked.">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;700;800&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+
+<body>
+  <div id="bg"></div>
+  <div id="arena"></div>
+  <div id="aura"></div><canvas id="scene" aria-hidden="true"></canvas>
+  <a class="skip" href="#main" data-t="skip"></a>
+  <header class="bar">
+    <a class="logo" href="#home" dir="ltr">ROBO<br>CAMP<br>5D</a>
+    <button id="burger" class="pill" aria-expanded="false" aria-controls="nav">☰ <span data-t="menu"></span></button>
+    <nav id="nav"><a href="#home" data-t="n_home"></a><a href="#about" data-t="n_about"></a><a href="#who"
+        data-t="n_who"></a><a href="#journey" data-t="n_journey"></a><a href="#comp" data-t="n_comp"></a><a
+        href="#prizes" data-t="n_prizes"></a><a href="#register" data-t="n_register"></a></nav>
+    <button id="lang" class="pill">English</button>
+  </header>
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="home-t">
+      <p class="tag up" data-t="label"></p>
+      <h1 id="home-t" class="up"><span data-t="h1"></span><span class="shine" data-t="h2"></span></h1>
+      <p class="motto up" data-t="motto"></p>
+      <p class="sub up" data-t="desc"></p>
+      <div class="actions up"><a class="pill cta" href="#register" data-t="register"></a><a class="pill" href="#about"
+          data-t="explore"></a></div>
+      <div class="meta up"><span data-t="date"></span><span data-t="place"></span></div>
+      <ul class="facts up">
+        <li data-t="s1"></li>
+        <li data-t="s2"></li>
+        <li data-t="s3"></li>
+      </ul>
+    </section>
+    <section id="about" class="sec " aria-labelledby="about-t">
+      <h2 id="about-t" class="reveal" data-t="about_t"></h2>
+      <p class="lead reveal" data-t="about_p"></p>
+      <ol class="path">
+        <li class="reveal"><i>01</i>
+          <div>
+            <h3 data-t="a1"></h3>
+            <p data-t="a1p"></p>
+          </div>
+        </li>
+        <li class="reveal"><i>02</i>
+          <div>
+            <h3 data-t="a2"></h3>
+            <p data-t="a2p"></p>
+          </div>
+        </li>
+        <li class="reveal"><i>03</i>
+          <div>
+            <h3 data-t="a3"></h3>
+            <p data-t="a3p"></p>
+          </div>
+        </li>
+        <li class="reveal"><i>04</i>
+          <div>
+            <h3 data-t="a4"></h3>
+            <p data-t="a4p"></p>
+          </div>
+        </li>
+        <li class="reveal"><i>05</i>
+          <div>
+            <h3 data-t="a5"></h3>
+            <p data-t="a5p"></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+    <section id="who" class="sec " aria-labelledby="who-t">
+      <h2 id="who-t" data-t="who_t" class="reveal"></h2>
+      <div class="trio">
+        <article class="orb panel reveal" tabindex="0">
+          <div class="core" aria-hidden="true">⚛</div>
+          <h3 data-t="w1"></h3>
+          <p data-t="w1p"></p>
+        </article>
+        <article class="orb panel reveal" tabindex="0">
+          <div class="core" aria-hidden="true">🚀</div>
+          <h3 data-t="w2"></h3>
+          <p data-t="w2p"></p>
+        </article>
+        <article class="orb panel reveal" tabindex="0">
+          <div class="core" aria-hidden="true">🎓</div>
+          <h3 data-t="w3"></h3>
+          <p data-t="w3p"></p>
+        </article>
+      </div>
+    </section>
+    <section id="journey" class="sec " aria-labelledby="journey-t">
+      <h2 id="journey-t" data-t="j_t" class="reveal"></h2>
+      <p class="note reveal" data-t="j_note"></p>
+      <div class="line reveal" role="tablist"><i id="fill"></i><button role="tab" id="tab1" aria-controls="dayPanel"
+          data-day="1"><b>01</b><span data-t="d1"></span></button><button role="tab" id="tab2" aria-controls="dayPanel"
+          data-day="2"><b>02</b><span data-t="d2"></span></button><button role="tab" id="tab3" aria-controls="dayPanel"
+          data-day="3"><b>03</b><span data-t="d3"></span></button><button role="tab" id="tab4" aria-controls="dayPanel"
+          data-day="4"><b>04</b><span data-t="d4"></span></button><button role="tab" id="tab5" aria-controls="dayPanel"
+          data-day="5"><b>05</b><span data-t="d5"></span></button><button role="tab" id="tab6" aria-controls="dayPanel"
+          data-day="6"><b>06</b><span data-t="d6"></span></button><button role="tab" id="tab7" aria-controls="dayPanel"
+          data-day="7" class=final><b>07</b><span data-t="d7"></span></button></div>
+      <div id="dayPanel" class="day panel reveal" role="tabpanel" aria-live="polite">
+        <div class="num" id="dNum" aria-hidden="true"></div>
+        <div>
+          <p class="tag"><span data-t="day"></span> <span id="dN"></span> · <span data-t="d_date"></span></p>
+          <h3 id="dTitle"></h3>
+          <p id="dDesc"></p>
+          <ul id="dActs"></ul>
+        </div>
+      </div>
+    </section>
+    <section id="hands" class="sec " aria-labelledby="hands-t">
+      <h2 id="hands-t" data-t="hands_t" class="reveal"></h2>
+      <p class="lead reveal" data-t="hands_p"></p>
+      <div class="lab">
+        <div class="steps"><button class="step reveal" data-step="1" aria-pressed="false"><b data-t="k1"></b><span
+              data-t="k1p"></span></button><button class="step reveal" data-step="2" aria-pressed="false"><b
+              data-t="k2"></b><span data-t="k2p"></span></button><button class="step reveal" data-step="3"
+            aria-pressed="false"><b data-t="k3"></b><span data-t="k3p"></span></button><button class="step reveal"
+            data-step="4" aria-pressed="false"><b data-t="k4"></b><span data-t="k4p"></span></button><button
+            class="step reveal" data-step="5" aria-pressed="false"><b data-t="k5"></b><span
+              data-t="k5p"></span></button></div>
+        <div class="circuit panel reveal" aria-hidden="true"><svg viewBox="0 0 300 300">
+            <g class="wires">
+              <path d="M150 150V40" />
+              <path d="M150 150H255V95" />
+              <path d="M150 150L235 245" />
+              <path d="M150 150L65 245" />
+              <path d="M150 150H45V95" />
+            </g>
+            <rect class="chip" x="115" y="115" width="70" height="70" rx="14" /><text x="150" y="156">CPU</text>
+            <g class="node" data-n="1">
+              <circle cx="150" cy="40" r="26" /><text x="150" y="48">⚙</text>
+            </g>
+            <g class="node" data-n="2">
+              <circle cx="255" cy="95" r="26" /><text x="255" y="103">📡</text>
+            </g>
+            <g class="node" data-n="3">
+              <circle cx="235" cy="245" r="26" /><text x="235" y="253">⌨</text>
+            </g>
+            <g class="node" data-n="4">
+              <circle cx="65" cy="245" r="26" /><text x="65" y="253">🔁</text>
+            </g>
+            <g class="node" data-n="5">
+              <circle cx="45" cy="95" r="26" /><text x="45" y="103">🤝</text>
+            </g>
+          </svg></div>
+      </div>
+    </section>
+    <section id="comp" class="sec dramatic" aria-labelledby="comp-t">
+      <h2 id="comp-t" data-t="c_t" class="reveal"></h2>
+      <p class="kicker reveal" dir="auto" data-t="c_sub"></p>
+      <p class="lead reveal" data-t="c_p"></p>
+      <div class="quad">
+        <div class="hud panel reveal">
+          <h3 data-t="c1"></h3>
+          <!-- <p data-t="c1p"></p> -->
+        </div>
+        <div class="hud panel reveal">
+          <h3 data-t="c2"></h3>
+          <p data-t="c2p"></p>
+        </div>
+        <div class="hud panel reveal">
+          <h3 data-t="c3"></h3>
+          <!-- <p data-t="c3p"></p> -->
+        </div>
+        <div class="hud panel reveal">
+          <h3 data-t="c4"></h3>
+          <!-- <p data-t="c4p"></p> -->
+        </div>
+      </div>
+    </section>
+    <section id="prizes" class="sec " aria-labelledby="prizes-t">
+      <h2 id="prizes-t" data-t="p_t" class="reveal"></h2>
+      <div class="podium">
+        <div class="step2 panel reveal"><em aria-hidden="true">🥈</em>
+          <h3 data-t="r2"></h3>
+          <!-- <p data-t="cash"></p> -->
+        </div>
+        <div class="step1 panel reveal"><em aria-hidden="true">🏆</em>
+          <h3 data-t="r1"></h3>
+          <!-- <p data-t="cash"></p> -->
+        </div>
+        <div class="step3 panel reveal"><em aria-hidden="true">🥉</em>
+          <h3 data-t="r3"></h3>
+          <!-- <p data-t="cash"></p> -->
+        </div>
+      </div>
+      <div class="awards">
+        <div class="panel reveal">
+          <h3 data-t="cert"></h3>
+          <p data-t="certp"></p>
+        </div>
+        <div class="panel reveal">
+          <h3 data-t="rec"></h3>
+          <!-- <p data-t="recp"></p> -->
+        </div>
+      </div>
+    </section>
+    <section id="register" class="sec final-cta" aria-labelledby="register-t">
+      <h2 id="register-t" data-t="cta_t" class="reveal"></h2>
+      <p class="lead reveal" data-t="cta_p"></p>
+      <button id="regBtn" class="pill cta big reveal" data-t="register"></button>
+      <!-- <p class="note reveal" data-t="reg_info"></p> -->
+      <p id="soon" class="panel soon" role="status" data-t="soon" hidden></p>
+    </section>
+    <section id="faq" class="sec " aria-labelledby="faq-t">
+      <h2 id="faq-t" data-t="f_t" class="reveal"></h2>
+      <div class="faq">
+        <details class="panel reveal">
+          <summary data-t="q1"></summary>
+          <p data-t="q1a"></p>
+        </details>
+        <details class="panel reveal">
+          <summary data-t="q2"></summary>
+          <p data-t="q2a"></p>
+        </details>
+        <details class="panel reveal">
+          <summary data-t="q3"></summary>
+          <p data-t="q3a"></p>
+        </details>
+        <details class="panel reveal">
+          <summary data-t="q4"></summary>
+          <p data-t="q4a"></p>
+        </details>
+        <details class="panel reveal">
+          <summary data-t="q5"></summary>
+          <p data-t="q5a"></p>
+        </details>
+        <details class="panel reveal">
+          <summary data-t="q6"></summary>
+          <p data-t="q6a"></p>
+        </details>
+        <details class="panel reveal">
+          <summary data-t="q7"></summary>
+          <p data-t="q7a"></p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="panel">
+    <div><a class="logo" href="#home" dir="ltr">ROBO<br>CAMP<br>7D</a>
+      <h3 data-t="brand"></h3>
+      <p data-t="ft_p"></p>
+    </div>
+    <nav aria-labelledby="fl">
+      <h3 data-t="links" id="fl"></h3><a href="#home" data-t="n_home"></a><a href="#about" data-t="n_about"></a><a
+        href="#who" data-t="n_who"></a><a href="#journey" data-t="n_journey"></a><a href="#comp" data-t="n_comp"></a><a
+        href="#prizes" data-t="n_prizes"></a><a href="#register" data-t="n_register"></a><a href="#faq"
+        data-t="n_faq"></a>
+    </nav>
+    <div>
+      <h3 data-t="social"></h3>
+       <p>
+    <a href="https://www.facebook.com/share/1LGXVyEiwo/" target="_blank" rel="noopener noreferrer" data-t="facebook"></a>
+    ·
+    <a href="https://www.linkedin.com/company/ieee-bu-sb/" target="_blank" rel="noopener noreferrer" data-t="linkedin"></a>
+    
+    <!-- <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" data-t="instagram"></a> -->
+  </p>
+
+      <h3 data-t="contact"></h3>
+    <p>
+  <a href="mailto:ieeebusbofficial@gmail.com" data-t="co"></a>
+</p>
+    </div>
+    <p data-t="copy" class="copy"></p>
+  </footer>
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script
+    type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+  <script type="module" src="js/three-scene.js"></script>
+</body>
+
+</html>
