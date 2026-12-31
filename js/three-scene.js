@@ -272,7 +272,10 @@ const POSE = {
     [0.41, -0.3, 0.45],
     [-0.42, 0.25, 0.6],
     [0.43, 0.3, 0.55],
+    
   ],
+
+    gallery: [[0,.42,.3],[-.46,-.4,.6],[.46,-.4,.6]],
 };
 const mouse = new THREE.Vector2(),
   ray = new THREE.Raycaster();
