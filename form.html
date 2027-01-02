@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>التسجيل في الورشة | Workshop Registration</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/form.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <main>
+      <h1>التسجيل في الورشة</h1>
+      <p class="lead">
+        Workshop Registration · كل الحقول مطلوبة إلا المكتوب جنبها "اختياري"
+      </p>
+      <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+
+      <form id="form" novalidate>
+        <fieldset id="step1">
+          <legend>البيانات الأساسية</legend>
+          <label
+            >Name in English <small>الاسم ثلاثي على الأقل</small
+            ><input
+              class="ltr"
+              name="name_en"
+              autocomplete="name"
+              maxlength="100"
+          /></label>
+          <label
+            >الاسم باللغة العربية <input name="name_ar" maxlength="100"
+          /></label>
+          <label
+            >Gmail
+            <input
+              class="ltr"
+              type="email"
+              name="email"
+              placeholder="name@gmail.com"
+              autocomplete="email"
+              maxlength="120"
+          /></label>
+          <label
+            >Phone number <small>رقم الموبايل</small
+            ><input
+              class="ltr"
+              type="tel"
+              inputmode="numeric"
+              name="phone"
+              placeholder="01XXXXXXXXX"
+              autocomplete="tel"
+          /></label>
+          <label
+            >National ID <small>الرقم القومي (١٤ رقم)</small
+            ><input
+              class="ltr"
+              inputmode="numeric"
+              name="national_id"
+              maxlength="14"
+              autocomplete="off"
+          /></label>
+          <label
+            ><span dir="ltr">What do you expect to learn in the workshop?</span
+            ><textarea name="expectations" rows="3" maxlength="1000"></textarea>
+          </label>
+          <label
+            >LinkedIn Profile
+            <input
+              class="ltr"
+              type="url"
+              name="linkedin"
+              placeholder="https://linkedin.com/in/username"
+              maxlength="200"
+          /></label>
+          <label
+            >Other social media links <small>اختياري</small
+            ><textarea
+              class="ltr"
+              name="other_links"
+              rows="2"
+              maxlength="500"
+            ></textarea>
+          </label>
+          <div class="q" role="radiogroup" aria-label="Faculty">
+            Faculty · الكلية
+            <div class="choices">
+              <label
+                ><input type="radio" name="student_type" value="shoubra" />
+                هندسة شبرا</label
+              >
+              <label
+                ><input type="radio" name="student_type" value="external" />
+                أخرى · Other</label
+              >
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset id="step2" hidden>
+          <legend id="legend2"></legend>
+          <label class="ext"
+            >University · الجامعة <input name="university" maxlength="100"
+          /></label>
+          <label class="ext"
+            >Faculty name · اسم الكلية
+            <input name="faculty_name" maxlength="100"
+          /></label>
+          <label
+            >Academic year · الفرقة
+            <select name="academic_year">
+              <option value="">اختار</option>
+              <option value="0">الفرقة الإعدادية</option>
+              <option value="1">الفرقة الأولى</option>
+              <option value="2">الفرقة الثانية</option>
+              <option value="3">الفرقة الثالثة</option>
+              <option value="4">الفرقة الرابعة</option>
+            </select>
+          </label>
+          <label id="deptSh"
+            >Department · القسم
+            <select name="department_sh">
+              <option value="">اختار</option>
+              <option>الهندسة الكهربية</option>
+              <option>الهندسة الميكانيكية</option>
+              <option>الهندسة المدنية</option>
+              <option>الهندسة المعمارية</option>
+              <option>هندسة المساحة</option>
+              <option>الهندسة الصناعية</option>
+              <option>أخرى</option>
+            </select>
+          </label>
+          <label id="deptExt"
+            >Department · القسم <input name="department_ext" maxlength="100"
+          /></label>
+          <label class="sh"
+            >النظام
+            <select name="study_system">
+              <option value="">اختار</option>
+              <option value="credit">ساعات معتمدة (Credit hours)</option>
+              <option value="general">عام</option>
+            </select>
+          </label>
+          <label class="sh"
+            >College ID · الرقم الجامعي
+            <input class="ltr" name="college_id" maxlength="30"
+          /></label>
+          <label class="sh"
+            >College email <small>اختياري</small
+            ><input
+              class="ltr"
+              type="email"
+              name="college_email"
+              maxlength="120"
+          /></label>
+          <label class="agree"
+            ><input type="checkbox" name="consent" />
+            <span
+              >موافق إن بياناتي تتحفظ وتُستخدم لتنظيم الورشة بس.</span
+            ></label
+          >
+        </fieldset>
+
+        <input
+          class="hp"
+          name="website"
+          tabindex="-1"
+          autocomplete="off"
+          aria-hidden="true"
+        />
+        <div class="row">
+          <button type="button" id="back" hidden>رجوع</button>
+          <button type="button" class="main" id="next">التالي</button>
+        </div>
+        <p class="msg" id="msg" role="alert"></p>
+      </form>
+      <div class="done" id="done" hidden>
+        <h2>✅ تم تسجيلك بنجاح</h2>
+        <p>هنتواصل معاك على الإيميل أو الموبايل.</p>
+      </div>
+    </main>
+
+    <script src="js/form.js" defer></script>
+  </body>
+</html>

@@ -7,20 +7,21 @@ window.CONFIG = { registrationUrl: "" };
 
 /* كل سطر: المفتاح: [عربي, English] */
 window.TEXT = {
-  title: ["بوت كامب الروبوتات — 5 أيام", "5-Day Robotics Bootcamp"],
-  brand: ["بوت كامب الروبوتات — 5 أيام", "5-Day Robotics Bootcamp"],
+  title: ["ورك شوب الروبوتات — 5 أيام", "5-Day Robotics Workshop xl"],
+  brand: ["ورك شوب الروبوتات — 5 أيام", "5-Day Robotics Workshop xl"],
   skip: ["انتقل للمحتوى", "Skip to content"],
   menu: ["القائمة", "Menu"],
   n_home: ["الرئيسية", "Home"],
-  n_about: ["عن البوت كامب", "About"],
+  n_about: ["عن الورك شوب", "About"],
   n_who: ["مين يشارك", "Who Can Join"],
   n_journey: ["رحلة الـ5 أيام", "5-Day Journey"],
   n_comp: ["المسابقة", "Competition"],
   n_prizes: ["الجوائز", "Prizes"],
   n_faq: ["أسئلة شائعة", "FAQ"],
   n_register: ["سجّل", "Register"],
+  // n_FAQ: ["أسئلة شائعة", "FAQ"],
 
-  label: ["بوت كامب روبوتات · 5 أيام", "5-DAY ROBOTICS BOOTCAMP"],
+  label: ["ورك شوب روبوتات · 5 أيام", "5-DAY ROBOTICS WORKSHOP XL"],
   h1: ["مش مجرد ورشة...", "MORE THAN A WORKSHOP."],
   h2: [
     "دي بداية رحلتك في عالم الروبوتات.",
@@ -32,15 +33,15 @@ window.TEXT = {
     "A full week of learning, experimenting and challenge. Learn hands-on robotics, build your project and prove yourself in the final competition.",
   ],
   register: ["سجّل الآن", "REGISTER NOW"],
-  explore: ["اكتشف البوت كامب", "Explore the Bootcamp"],
+  explore: ["اكتشف الورك شوب", "Explore the Workshop"],
   date: ["📅 24-1-2027 : 28-1-2027 ", "📅 24-1-2027 : 28-1-2027"],
   place: ["📍 هندسة شبرا الخلفاوي", "📍 Shubra Faculty of Engineering (Al-Khalafawi)"],
   s1: ["5 أيام", "5 DAYS"],
   s2: ["تعلّم بإيدك", "HANDS-ON LEARNING"],
   s3: ["مسابقة نهائية", "FINAL COMPETITION"],
 
-  about_en: ["WHAT IS THIS BOOTCAMP?", "ABOUT"],
-  about_t: ["إيه حكاية البوت كامب؟", "WHAT IS THIS BOOTCAMP?"],
+  about_en: ["WHAT IS THIS WORKSHOP?", "ABOUT"],
+  about_t: ["إيه حكاية الورك شوب؟", "WHAT IS THIS WORKSHOP?"],
   about_p: [
     "سبع أيام من التعلم العملي، هتكتشف فيهم عالم الروبوتات وتحوّل اللي بتتعلمه لمشاريع حقيقية شغالة.",
     "A seven-day practical learning experience where students discover robotics and turn what they learn into real working projects.",
@@ -213,7 +214,7 @@ window.TEXT = {
     "Do I need previous robotics experience?",
   ],
   q2a: ["لا", "NO"],
-  q3: ["البوت كامب عملي؟", "Is the bootcamp practical?"],
+  q3: ["الورك شوب عملي؟", "Is the workshop practical?"],
   q3a: [
     "أيوه، هتطبّق اللي بتتعلمه في أنشطة ومشاريع عملية.",
     "Yes. You apply what you learn through practical activities and projects.",

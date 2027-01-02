@@ -1,0 +1,299 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+[hidden] {
+  display: none !important;
+}
+html {
+  background: #0a0e18 linear-gradient(#0a0e18, #102046 60%, #2b68d0) fixed;
+}
+body {
+  min-height: 100svh;
+  color: #fff;
+  font-family: Alexandria, sans-serif;
+  line-height: 1.7;
+  padding: 32px 16px;
+}
+main {
+  max-width: 640px;
+  margin: auto;
+  background: #0c182eb3;
+  backdrop-filter: blur(5px);
+  border: 1px solid #ffffff25;
+  border-radius: 24px;
+  padding: 28px 22px;
+}
+h1 {
+  font-size: 26px;
+  text-align: center;
+}
+.lead {
+  text-align: center;
+  color: #b4c6e6;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+.bar {
+  height: 6px;
+  background: #ffffff1f;
+  border-radius: 9px;
+  overflow: hidden;
+  margin-bottom: 22px;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  width: 50%;
+  background: linear-gradient(90deg, #3dceff, #5c98ff);
+  transition: width 0.4s;
+}
+fieldset {
+  border: 0;
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+legend {
+  font-size: 18px;
+  font-weight: 700;
+  color: #9de6ff;
+  margin-bottom: 14px;
+}
+label,
+.q {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+label small,
+.q small {
+  color: #b4c6e6;
+  font-weight: 300;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  font: inherit;
+  color: #fff;
+  background: #14294d;
+  border: 1px solid #7397d666;
+  border-radius: 12px;
+  padding: 11px 14px;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #6edbff;
+  border-color: transparent;
+}
+.ltr {
+  direction: ltr;
+  text-align: left;
+}
+.bad {
+  border-color: #ff8080;
+}
+.err {
+  color: #ffb3b3;
+  font-size: 12px;
+  font-weight: 300;
+}
+.choices {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.choices label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 150px;
+  border: 1px solid #7397d666;
+  border-radius: 12px;
+  padding: 11px 14px;
+  cursor: pointer;
+}
+.choices input,
+.agree input {
+  width: auto;
+}
+.agree {
+  display: flex;
+  gap: 10px;
+  align-items: start;
+}
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+button {
+  flex: 1;
+  font: inherit;
+  font-weight: 700;
+  border-radius: 99px;
+  padding: 13px;
+  border: 1px solid #fff8;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+button.main {
+  background: #fff;
+  color: #14294d;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.msg {
+  margin-top: 14px;
+  text-align: center;
+  color: #ffd36e;
+  font-size: 14px;
+}
+.done {
+  text-align: center;
+  padding: 30px 0;
+}
+.hp {
+  position: absolute;
+  width: 1px !important;
+  height: 1px;
+  opacity: 0;
+  padding: 0 !important;
+  border: 0 !important;
+  clip-path: inset(50%);
+}
+
+/* أنيميشن خفيف */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.35;
+  z-index: -1;
+  pointer-events: none;
+  animation: float 12s ease-in-out infinite alternate;
+}
+body::before {
+  background: #3dceff;
+  top: -80px;
+  right: -60px;
+}
+body::after {
+  background: #5c98ff;
+  bottom: -100px;
+  left: -60px;
+  animation-delay: -6s;
+}
+@keyframes float {
+  to {
+    transform: translate(60px, 80px) scale(1.2);
+  }
+}
+main {
+  animation: up 0.7s ease both;
+}
+fieldset:not([hidden]) > * {
+  animation: up 0.5s ease both;
+}
+fieldset > :nth-child(3) {
+  animation-delay: 0.05s;
+}
+fieldset > :nth-child(4) {
+  animation-delay: 0.1s;
+}
+fieldset > :nth-child(5) {
+  animation-delay: 0.15s;
+}
+fieldset > :nth-child(6) {
+  animation-delay: 0.2s;
+}
+fieldset > :nth-child(n + 7) {
+  animation-delay: 0.25s;
+}
+@keyframes up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+input,
+select,
+textarea,
+.choices label {
+  transition:
+    border-color 0.25s,
+    box-shadow 0.25s,
+    transform 0.25s;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  box-shadow: 0 0 18px #6edbff55;
+}
+.choices label:hover {
+  transform: translateY(-2px);
+}
+.choices label:has(:checked) {
+  border-color: #6edbff;
+  box-shadow: 0 0 18px #6edbff55;
+}
+button {
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px #6edbff55;
+}
+button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.bad {
+  animation: shake 0.35s;
+}
+@keyframes shake {
+  25% {
+    transform: translateX(6px);
+  }
+  75% {
+    transform: translateX(-6px);
+  }
+}
+.done:not([hidden]) {
+  animation: pop 0.6s cubic-bezier(0.2, 1.5, 0.4, 1) both;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+#fx {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}

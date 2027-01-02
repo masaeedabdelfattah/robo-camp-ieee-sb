@@ -78,18 +78,6 @@
   nav.addEventListener("click", (e) => e.target.closest("a") && menu(false));
   addEventListener("keydown", (e) => e.key === "Escape" && menu(false));
 
-  $("regBtn").onclick = () => {
-    const url = window.CONFIG.registrationUrl;
-    if (!/^https:\/\//.test(url)) {
-      $("soon").hidden = false;
-      return;
-    }
-    const a = Object.assign(document.createElement("a"), {
-      href: url,
-      target: "_blank",
-      rel: "noopener",
-    });
-    a.click();
-  };
+  $("regBtn").onclick = () => { window.open("form.html", "_blank"); };
   apply();
 })();

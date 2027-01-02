@@ -11,7 +11,7 @@ html {
   scroll-padding-top: 90px;
 }
 body {
-  background: #0d0d10;
+  background: #0d0e10;
   color: #fff;
   font-family: Alexandria, "Plus Jakarta Sans", sans-serif;
   line-height: 1.8;
@@ -30,7 +30,7 @@ button {
   cursor: pointer;
 }
 :focus-visible {
-  outline: 3px solid #ff9df0;
+  outline: 3px solid #9de6ff;
   outline-offset: 3px;
 }
 #bg,
@@ -42,7 +42,7 @@ button {
   pointer-events: none;
 }
 #bg {
-  background: linear-gradient(#0d0d10 25%, #22144d 62%, #5b2bd0 100%);
+  background: linear-gradient(#0d0e10 25%, #14294d 62%, #2b68d0 100%);
 }
 #arena {
   opacity: 0;
@@ -51,24 +51,24 @@ button {
     conic-gradient(
       from 160deg at 15% -5%,
       transparent,
-      #ff3d9b33 12deg,
+      #3dceff33 12deg,
       transparent 24deg
     ),
     conic-gradient(
       from 176deg at 85% -5%,
       transparent,
-      #8b5cff44 12deg,
+      #5c98ff44 12deg,
       transparent 24deg
     ),
-    linear-gradient(#0a0610ee, #2a0833dd);
+    linear-gradient(#060a10ee, #081833dd);
 }
 #arena::after {
   content: "";
   position: absolute;
   inset: 55% -40% 0;
   background:
-    repeating-linear-gradient(90deg, #c08bff66 0 1px, transparent 1px 70px),
-    repeating-linear-gradient(#c08bff66 0 1px, transparent 1px 50px);
+    repeating-linear-gradient(90deg, #8bb6ff66 0 1px, transparent 1px 70px),
+    repeating-linear-gradient(#8bb6ff66 0 1px, transparent 1px 50px);
   transform: perspective(380px) rotateX(62deg);
   transform-origin: top;
 }
@@ -78,7 +78,7 @@ body.in-arena #arena {
 #aura {
   background: radial-gradient(
     520px circle at var(--x, 50%) var(--y, 65%),
-    #b36bff4d,
+    #6ba1ff4d,
     transparent 70%
   );
 }
@@ -98,7 +98,7 @@ footer {
   inset-inline-start: 12px;
   z-index: 30;
   background: #fff;
-  color: #2a1760;
+  color: #173260;
   padding: 8px 14px;
   border-radius: 9px;
 }
@@ -117,7 +117,7 @@ footer {
   gap: 12px;
   padding: 8px 14px;
   border-radius: 99px;
-  background: #140c2eaa;
+  background: #0c182eaa;
   border: 1px solid #ffffff22;
   backdrop-filter: blur(16px);
 }
@@ -132,13 +132,13 @@ footer {
   font:
     800 10px/1.15 "Plus Jakarta Sans",
     sans-serif;
-  background: #46356f;
-  box-shadow: 0 0 26px #8b5cf6aa;
+  background: #354a6f;
+  box-shadow: 0 0 26px #5c94f6aa;
   animation: pulse 3s infinite;
 }
 @keyframes pulse {
   50% {
-    box-shadow: 0 0 48px #b794ff;
+    box-shadow: 0 0 48px #94bbff;
   }
 }
 #nav {
@@ -153,8 +153,8 @@ footer {
 }
 #nav a:hover,
 #nav a.on {
-  background: #8b5cf655;
-  box-shadow: 0 0 18px #8b5cf666;
+  background: #5c94f655;
+  box-shadow: 0 0 18px #5c94f666;
 }
 #burger {
   display: none;
@@ -175,13 +175,13 @@ footer {
 }
 .pill:hover {
   background: #fff;
-  color: #2a1760;
+  color: #173260;
   transform: translateY(-3px);
-  box-shadow: 0 10px 30px #a77bff88;
+  box-shadow: 0 10px 30px #7babff88;
 }
 .cta {
   background: #fff;
-  color: #2a1760;
+  color: #173260;
   border-color: #fff;
   box-shadow: 0 0 0 6px #ffffff2e;
   animation: ring 2s infinite;
@@ -196,7 +196,7 @@ footer {
   padding: 20px 60px;
 }
 .panel {
-  background: #140c2eb8;
+  background: #0c182eb8;
   backdrop-filter: blur(14px);
   border: 1px solid #ffffff25;
   border-radius: 22px;
@@ -205,8 +205,8 @@ footer {
   display: inline-block;
   font-size: 13px;
   font-weight: 700;
-  border: 1px solid #9b78ff;
-  background: #4c338066;
+  border: 1px solid #78aaff;
+  background: #334f8066;
   border-radius: 99px;
   padding: 5px 18px;
 }
@@ -216,9 +216,9 @@ footer {
   background: linear-gradient(
     100deg,
     #fff 10%,
-    #c9a8ff 35%,
-    #8d5cff 55%,
-    #ff9df0 72%,
+    #a8c8ff 35%,
+    #5c98ff 55%,
+    #9de6ff 72%,
     #fff 90%
   );
   background-size: 250% 100%;
